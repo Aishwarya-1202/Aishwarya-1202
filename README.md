@@ -1,18 +1,17 @@
 <h1 align="center">Hi 👋, I'm Chenna Aishwarya</h1>
-<h3 align="center">Web Developer | Building responsive and user-focused web applications</h3>
-
+<h3 align="center">Aspiring Data Scientist | Python • SQL • Data Analytics • Machine Learning • AI</h3>
 ---
 
 ## 🛠️ Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html" alt="HTML" height="30" />
-  <img src="https://skillicons.dev/icons?i=css" alt="CSS" height="30" />
-  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="30" />
-  <img src="https://skillicons.dev/icons?i=react" alt="React" height="30" />
-  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" height="30" />
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="30" />
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" height="30" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" height="30" />
+  <img src="https://skillicons.dev/icons?i=sql" alt="SQL" height="30" />
+  <img src="https://skillicons.dev/icons?i=NumPy" alt="NumPy" height="30" />
+  <img src="https://skillicons.dev/icons?i=pandas" alt="Pandas" height="30" />
+  <img src="https://skillicons.dev/icons?i=matplotlib" alt="Matplotlib" height="30" />
+  <img src="https://skillicons.dev/icons?i=seaborn" alt="Seaborn" height="30" />
+  <img src="https://skillicons.dev/icons?i=MongoDB" alt="MongoDB" height="30" />
   <img src="https://skillicons.dev/icons?i=git" alt="Git" height="30" />
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" />
 </p>

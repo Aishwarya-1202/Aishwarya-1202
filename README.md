@@ -1,44 +1,73 @@
-<h1 align="center">Hi 👋, I'm Chenna Aishwarya</h1>
-<h3 align="center">Aspiring Data Scientist | Python • SQL • Data Analytics • Machine Learning • AI</h3>
----
+<h1 align="center">👋 Hi, I'm Aishwarya</h1>
 
-## 🛠️ Skills
+<h3 align="center">
+  Aspiring Data Scientist | Python • SQL • Data Analytics • Machine Learning • AI
+</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" height="30" />
-  <img src="https://skillicons.dev/icons?i=sql" alt="SQL" height="30" />
-  <img src="https://skillicons.dev/icons?i=NumPy" alt="NumPy" height="30" />
-  <img src="https://skillicons.dev/icons?i=pandas" alt="Pandas" height="30" />
-  <img src="https://skillicons.dev/icons?i=matplotlib" alt="Matplotlib" height="30" />
-  <img src="https://skillicons.dev/icons?i=seaborn" alt="Seaborn" height="30" />
-  <img src="https://skillicons.dev/icons?i=MongoDB" alt="MongoDB" height="30" />
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" height="30" />
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" />
+  <a href="https://github.com/Aishwarya-1202">
+    <img src="https://img.shields.io/badge/GitHub-Aishwarya--1202-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 BCA Graduate
+- 📊 Currently learning Data Science with AI
+- 🐍 Working with Python for Data Analysis
+- 🗄️ Practicing SQL and MongoDB
+- 📈 Exploring Data Analysis, Statistics and Data Visualization
+- 🤖 Learning Machine Learning and Artificial Intelligence
+- 🚀 Interested in building practical, real-world data projects
+- 💡 Continuously learning and improving my technical skills
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,mongodb" height="45"/>
+</p>
+
+### 📊 Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="45"/>
+</p>
+
+**Python • NumPy • Pandas • Matplotlib • Seaborn**
+
+### 🤖 Machine Learning & AI
+
+**Machine Learning • Artificial Intelligence • Scikit-learn**
+
+### 🔧 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" height="45"/>
 </p>
 
 ---
 
-## 🚀 Projects
+## 📚 Currently Learning
 
-### 1. Real-Time Analytics Dashboard
-📊 A full-stack dashboard application built with React & MongoDB, featuring real-time data visualization and analytics.
-
-### 2. Responsive Weather App
-🌤️ A responsive weather application built with React and Tailwind CSS, fetching live weather data and displaying it with a clean UI.
-
-### 3. Task Manager Web App
-✅ A task management app built with React, Node.js & MongoDB, featuring CRUD functionality and user-friendly interface.
-
----
-
-## 📫 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/chenna-aishwarya" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:chenna.aishwarya2602@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+```text
+Python for Data Science
+        ↓
+SQL & Databases
+        ↓
+Statistics
+        ↓
+Data Analysis & EDA
+        ↓
+Data Visualization
+        ↓
+Machine Learning
+        ↓
+Artificial Intelligence
+        ↓
+Deep Learning & Generative AI

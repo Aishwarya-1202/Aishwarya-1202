@@ -195,9 +195,7 @@ My focus is to understand concepts, apply them through projects and continuously
 
 <div align="center">
 
-### 📊 Data • 🤖 AI • 🚀 Continuous Learning
-
-**Building my skills today to create better solutions tomorrow.**
+**🚀 The Best Is Yet to Be Built.**
 
 ⭐ Thanks for visiting my profile!
 

@@ -50,8 +50,7 @@
 🗄️ **SQL** — Queries • Joins • Aggregation • Database Analysis  
 📈 **Visualization** — Matplotlib • Seaborn • Power BI • Tableau  
 🤖 **Machine Learning** — Regression • Classification • Model Evaluation  
-🧠 **AI** — Deep Learning • NLP • Computer Vision • Generative AI  
-⚡ **Big Data** — PySpark & Data Processing  
+🧠 **AI** — Deep Learning • NLP 
 🐙 **Development Tools** — Git • GitHub • VS Code
 
 ---
@@ -68,11 +67,11 @@
 
 ### 🤖 AI & Machine Learning
 
-🤖 Machine Learning &nbsp; • &nbsp; 🧠 Deep Learning &nbsp; • &nbsp; 💬 NLP &nbsp; • &nbsp; 👁️ Computer Vision &nbsp; • &nbsp; ✨ Generative AI
+🤖 Machine Learning &nbsp; • &nbsp; 🧠 Deep Learning &nbsp; • &nbsp; 💬 NLP &nbsp; • &nbsp;
 
 ### 📈 Visualization & Big Data
 
-📊 Power BI &nbsp; • &nbsp; 📈 Tableau &nbsp; • &nbsp; ⚡ PySpark &nbsp; • &nbsp; 📉 Data Visualization
+📊 Power BI &nbsp; • &nbsp; 📈 Tableau &nbsp; • &nbsp; 📉 Data Visualization
 
 ### 🔧 Tools
 

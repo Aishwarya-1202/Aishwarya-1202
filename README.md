@@ -82,16 +82,12 @@
 
 # 🚀 Projects
 
-## 📊 Data Science & AI Portfolio
+### 🚲 Bike Rental Demand Prediction
+**Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn • Machine Learning**
 
-> 🚧 **Currently building my Data Science portfolio.**
+Analyzing historical bike rental data to identify rental trends, explore seasonal and weather patterns, and build machine learning models to predict daily bike rental demand.
 
-### 📈 Sales Data Analysis
-**Python • Pandas • NumPy • SQL • Matplotlib • Seaborn**
-
-Analyzing sales data to identify trends, product performance, customer behavior and useful business insights.
-
-**Status:** 🚧 In Progress
+**Status:** ✅ Completed**
 
 ---
 
@@ -171,18 +167,6 @@ Interactive memory game created to practice JavaScript, DOM manipulation and eve
 I believe that real progress comes from combining **strong fundamentals with consistent hands-on practice**.
 
 My focus is to understand concepts, apply them through projects and continuously improve my problem-solving skills.
-
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Aishwarya-1202&bg_color=050816&color=67E8F9&line=8B5CF6&point=F472B6&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity"
-width="98%"
-alt="Aishwarya GitHub Contribution Activity"
-/>
 
 ---
 

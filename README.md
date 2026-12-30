@@ -50,7 +50,7 @@
 🗄️ **SQL** — Queries • Joins • Aggregation • Database Analysis  
 📈 **Visualization** — Matplotlib • Seaborn • Power BI • Tableau  
 🤖 **Machine Learning** — Regression • Classification • Model Evaluation  
-🧠 **AI** — Deep Learning • NLP 
+🧠 **AI** — Deep Learning • NLP  
 🐙 **Development Tools** — Git • GitHub • VS Code
 
 ---
@@ -86,7 +86,7 @@
 
 Analyzing historical bike rental data to identify rental trends, explore seasonal and weather patterns, and build machine learning models to predict daily bike rental demand.
 
-**Status:** ✅ Completed**
+**Status:** ✅ Completed
 
 ---
 
